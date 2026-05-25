@@ -1,0 +1,1559 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <!-- The above 4 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+
+    <!-- Title  -->
+    <title>Ds &amp; Web Service</title>
+
+    <!-- Favicon  -->
+    <link rel="icon" href="img/core-img/icon.png">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+</head>
+<style>
+    body {
+        background-color: #f5f7fb;
+    }
+
+    /*--------------------------------------------*/
+
+    .service {
+        background: #f8f9fa;
+    }
+
+    .service-item {
+        background: #ffffff;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, .08);
+        transition: .4s;
+        height: 100%;
+    }
+
+    .service-item:hover {
+        transform: translateY(-8px);
+    }
+
+    .service-btn {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        background: #0d6efd;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .service-btn i {
+        color: #fff;
+    }
+
+    .service-content a {
+        text-decoration: none;
+        color: #222;
+        font-weight: 700;
+    }
+
+    .service-content a:hover {
+        color: #0d6efd;
+    }
+
+    .center-image {
+        max-height: 450px;
+        object-fit: contain;
+    }
+
+
+    /*---------------end service----------------------------*/
+    /*-----------------------------blog------------------------------*/
+
+
+    .section-title {
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+    .section-title span {
+        color: #0d6efd;
+        font-weight: 600;
+        text-transform: uppercase;
+    }
+
+    .blog-card {
+        background: #fff;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        transition: 0.4s;
+    }
+
+    .blog-card:hover {
+        transform: translateY(-10px);
+    }
+
+    .blog-img {
+        height: 250px;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .blog-content {
+        padding: 20px;
+    }
+
+    .blog-meta {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 15px;
+        color: #6c757d;
+        font-size: 14px;
+    }
+
+    .blog-icon {
+        font-size: 45px;
+        color: #0d6efd;
+        margin-bottom: 15px;
+    }
+
+    .blog-title {
+        font-size: 22px;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    .read-btn {
+        border-radius: 30px;
+    }
+
+
+    /*---------------------------end blog----------------------------------*/
+
+
+
+    .section-title h2 {
+        text-align: center;
+        font-weight: 700;
+        margin-bottom: 40px;
+    }
+
+
+    .input-group-text {
+        background: #0d6efd;
+        color: white;
+        border: none;
+    }
+
+    .resume {
+        padding: 80px 0;
+    }
+
+    .section-title {
+        text-align: center;
+        margin-bottom: 60px;
+    }
+
+    .section-title h2 {
+        font-size: 40px;
+        font-weight: 700;
+        color: #0d6efd;
+    }
+
+    .section-title p {
+        color: #6c757d;
+    }
+
+    .resume-title {
+        font-size: 28px;
+        font-weight: 700;
+        color: #212529;
+        margin-bottom: 25px;
+        border-left: 4px solid #0d6efd;
+        padding-left: 15px;
+    }
+
+    .resume-item {
+        position: relative;
+        padding: 20px;
+        margin-bottom: 25px;
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        transition: 0.3s;
+    }
+
+    .resume-item:hover {
+        transform: translateY(-5px);
+    }
+
+    .resume-item h4 {
+        color: #0d6efd;
+        font-size: 22px;
+        font-weight: 700;
+    }
+
+    .resume-item h5 {
+        display: inline-block;
+        background: #0d6efd;
+        color: #fff;
+        padding: 5px 12px;
+        border-radius: 20px;
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .resume-item p {
+        color: #555;
+    }
+
+    .resume-item ul {
+        padding-left: 20px;
+    }
+
+    .resume-item ul li {
+        margin-bottom: 10px;
+    }
+
+    .contact-list {
+        list-style: none;
+        padding: 0;
+    }
+
+    .contact-list li {
+        margin-bottom: 10px;
+    }
+
+    .contact-list i {
+        color: #0d6efd;
+        margin-right: 10px;
+    }
+
+    /*---------------------contact  form------------------------*/
+
+    .contact-box {
+        max-width: 600px;
+        margin: 50px auto;
+        background: #fff;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .error {
+        color: red;
+        font-size: 13px;
+    }
+
+    .success {
+        color: green;
+    }
+
+    /*----------------------------------end  form--------------------*/
+</style>
+
+<body>
+    <!-- Preloader Start -->
+    <div id="preloader">
+        <div class="preload-content">
+            <div id="world-load"></div>
+        </div>
+    </div>
+    <!-- Preloader End -->
+
+    <!-- ***** Header Area Start ***** -->
+    <header class="header-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <nav class="navbar navbar-expand-lg">
+                        <!-- Logo -->
+                        <a class="navbar-brand" href="index.html"><img src="./img/core-img/new.png" alt="Logo"></a>
+                        <!-- Navbar Toggler -->
+                        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#worldNav"
+                            aria-controls="worldNav" aria-expanded="false" aria-label="Toggle navigation"><span
+                                class="navbar-toggler-icon"></span></button>
+                        <!-- Navbar -->
+                        <div class="collapse navbar-collapse" id="worldNav">
+                            <ul class="navbar-nav ml-auto">
+                                <li class="nav-item active">
+                                    <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">About</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Services</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#update">Update</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#contact">Contact</a>
+                                </li>
+                            </ul>
+                            <!-- Search Form  -->
+                            <div id="search-wrapper">
+                                <form action="#">
+                                    <input type="text" id="search" placeholder="Search something...">
+                                    <div id="close-icon"></div>
+                                    <input class="d-none" type="submit" value="">
+                                </form>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ***** Header Area End ***** -->
+
+    <!-- ********** Hero Area Start ********** -->
+    <div class="hero-area">
+
+        <!-- Hero Slides Area -->
+        <div class="hero-slides owl-carousel">
+            <!-- Single Slide -->
+            <div class="single-hero-slide bg-img background-overlay"
+                style="background-image: url(img/blog-img/Complete-Guide-to-Web-Development-and-Design.jpg);"></div>
+            <!-- Single Slide -->
+            <div class="single-hero-slide bg-img background-overlay"
+                style="background-image: url(img/blog-img/Graphic-design-student-working-on-laptop-1-1024x684.jpg);">
+            </div>
+        </div>
+
+        <!-- Hero Post Slide -->
+        <div class="hero-post-area">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="hero-post-slide">
+                            <!-- Single Slide -->
+                            <div class="single-slide d-flex align-items-center">
+                                <div class="post-number">
+                                    <p>1</p>
+                                </div>
+                                <div class="post-title">
+                                    <a href="web-development.html">Modern Web Development Techniques for Beginners</a>
+                                </div>
+                            </div>
+                            <!-- Single Slide -->
+                            <div class="single-slide d-flex align-items-center">
+                                <div class="post-number">
+                                    <p>2</p>
+                                </div>
+                                <div class="post-title">
+                                    <a href="graphic-design.html">Creative Graphic Design Tips for Stunning Visuals</a>
+                                </div>
+                            </div>
+                            <!-- Single Slide -->
+                            <div class="single-slide d-flex align-items-center">
+                                <div class="post-number">
+                                    <p>3</p>
+                                </div>
+                                <div class="post-title">
+                                    <a href="video-editing.html">Professional Video Editing Techniques for High-Quality
+                                        Content</a>
+                                </div>
+                            </div>
+                            <!-- Single Slide -->
+                            <div class="single-slide d-flex align-items-center">
+                                <div class="post-number">
+                                    <p>4</p>
+                                </div>
+                                <div class="post-title">
+                                    <a href="digital-skills.html">Mastering Essential Digital Skills for the Modern
+                                        World</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ********** Hero Area End ********** -->
+    <div class="container py-5">
+        <div class="row align-items-center">
+
+            <!-- Left Side Image -->
+            <div class="col-md-6">
+                <div class="about-img">
+                    <img src="./img/core-img/custom-web-development-1024x1018.png" alt="About Image">
+                </div>
+            </div>
+
+            <!-- Right Side Text -->
+            <div class="col-md-6">
+                <div class="about-text">
+                    <h2>DS Web Service</h2>
+
+                    <p>
+                        DS Web Service is a professional digital solutions provider dedicated to helping businesses and
+                        individuals build a
+                        strong online presence through modern and creative technology services. We specialize in web
+                        development, creating
+                        responsive, fast, and user-friendly websites tailored to client needs, along with reliable web
+                        maintenance to ensure
+                        websites remain secure, updated, and fully functional at all times. Our team also handles
+                        complete project development
+                        solutions, delivering well-structured systems from planning to deployment with high-quality
+                        standards. In addition, we
+                        offer creative graphic design services, including logos, banners, posters, and social media
+                        content that enhance brand
+                        identity and visual appeal. To support digital marketing and content creation needs, we also
+                        provide professional video
+                        editing services, producing engaging and high-quality videos for promotions, business branding,
+                        and social media
+                        platforms. At DS Web Service, we are committed to innovation, creativity, and customer
+                        satisfaction, ensuring every
+                        project we deliver meets modern industry standards and helps our clients grow in the digital
+                        world.
+                    </p>
+
+                    <!-- Button -->
+                    <a href="./Cv/cv.pdf" class="btn btn-primary btn-lg mt-3">
+                        Hire Me
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline-dark btn-lg mt-3 ms-2">
+                        Contact
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- Menu Section -->
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume">
+
+        <div class="container">
+
+            <!-- Title -->
+            <div class="section-title" data-aos="fade-up">
+                <h2>Resume</h2>
+                <p>Professional profile, education and work experience.</p>
+            </div>
+
+            <div class="row">
+
+                <!-- Left Side -->
+                <div class="col-lg-6" data-aos="fade-right">
+
+                    <h3 class="resume-title">
+                        <i class="bi bi-person-circle"></i> Summary
+                    </h3>
+
+                    <div class="resume-item">
+                        <h4>A.M.M.W Dilhan Saliya Bandara Samarakoon</h4>
+
+                        <p>
+                            <em>
+                                My name is A.M.M.W. Dilhan Saliya Bandara Samarakoon, and I am a motivated and dedicated
+                                graduate who successfully completed a Bachelor of Science (B.Sc.) in Information
+                                Technology at SIBA Campus. Throughout my academic journey, I developed strong knowledge
+                                and practical skills in the field of Information Technology, including computer systems,
+                                software applications, digital technologies, and modern IT solutions.
+                            </em>
+                        </p>
+
+                        <ul class="contact-list">
+                            <li>
+                                <i class="bi bi-geo-alt-fill"></i>
+                                5/1/A Mahiyangana Road,Udadumbara
+                            </li>
+
+                            <li>
+                                <i class="bi bi-telephone-fill"></i>
+                                0763029980
+                            </li>
+
+                            <li>
+                                <i class="bi bi-envelope-fill"></i>
+                                dilhans114@gmail.com
+                            </li>
+                        </ul>
+                    </div>
+
+                    <h3 class="resume-title">
+                        <i class="bi bi-mortarboard-fill"></i> Education
+                    </h3>
+
+                    <div class="resume-item">
+                        <h4>M/V Udadumbara Secondry School</h4>
+                        <h5>2011-2014</h5>
+
+                        <p>
+                            <em>
+                                G.E.C O/L Exam (2011)
+                            </em>
+                        </p>
+
+                        <p>
+                            G.E.C A/L Exam (2014)
+                        </p>
+                    </div>
+
+                    <div class="resume-item">
+                        <h4>Bachelor of Science in Information Technology - SIBA CAMPUS</h4>
+                        <h5>2020- 2024</h5>
+
+                        <p>
+                            <em>
+                                The Bachelor of Science in Information Technology (BSc in IT) at SIBA Campus equips
+                                students with practical and theoretical knowledge in computing, software development,
+                                networking, and information systems.
+                            </em>
+                        </p>
+
+                        <p>
+                            This program prepares graduates for successful careers in the IT industry by developing
+                            technical skills, problem-solving abilities, and professional competence in modern
+                            technology environments.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- Right Side -->
+                <div class="col-lg-6" data-aos="fade-left">
+
+                    <h3 class="resume-title">
+                        <i class="bi bi-briefcase-fill"></i>
+                        Professional Experience
+                    </h3>
+
+                    <div class="resume-item">
+                        <h4>IDM Campus - KANDY</h4>
+                        <h5>2023</h5>
+
+                        <p>
+                            <em>Lab Assistant</em>
+                        </p>
+
+                        <ul>
+                            <li>
+                                Assisting users with software installations.
+                            </li>
+
+                            <li>
+                                Troubleshooting computer problems.
+                            </li>
+
+                            <li>
+                                Maintaining hardware and software in the lab.
+                            </li>
+
+                            <li>
+                                Providing basic training on the application.
+                            </li>
+                            <li>
+                                Creating posters Maintaining the website video editing
+                            </li>
+                            <h4>Nation Group - KANDY</h4>
+                            <h5>2023</h5>
+                            <li>
+                                Maintain /Update web Site & Application
+                            </li>
+                            <li>
+                                Design poster/banner,card,etc...
+                            </li>
+                            <li>
+                                Video Edit
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="resume-item">
+                        <h4>Other Qualifications</h4>
+                        <h5>2017-2019</h5>
+
+                        <ul>
+                            <li>
+                                Diploma in English - SIBA CAMPUS
+                            </li>
+
+                            <li>
+                                CENTIFICATE COURSE IN Information Technology - Nenasala
+                            </li>
+
+                            <li>
+                                Higher Diploma In Information Technology - Nenasala
+                            </li>
+
+                            <li>
+                                FullStack Developer Course
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Service Start -->
+    <div class="container-fluid service py-5">
+        <div class="container py-5">
+
+            <div class="text-center mx-auto mb-5" style="max-width:800px;">
+                <h4 class="text-uppercase text-primary">
+                    Our Services
+                </h4>
+
+                <p class="text-muted">
+                    We provide complete Frontend Development, Backend Development,
+                    Mobile App Development, Website Maintenance, Web Projects,
+                    Banner Design, Poster Design, Logo Design, Flyer design,Cv Design and Business Card
+                    Design services for businesses and organizations.
+                </p>
+            </div>
+
+            <div class="row align-items-center g-4">
+
+                <!-- Left Side -->
+                <div class="col-lg-4">
+
+                    <div class="service-item p-4 mb-4">
+                        <div class="d-flex">
+                            <div class="service-content text-end">
+                                <a href="#" class="h5 d-block mb-2">
+                                    Frontend Web Development
+                                </a>
+
+                                <p class="mb-0">
+                                    Modern responsive websites using HTML, CSS,
+                                    Bootstrap, JavaScript, React, and user-friendly
+                                    UI/UX design.
+                                </p>
+                            </div>
+
+                            <div class="ps-4">
+                                <div class="service-btn">
+                                    <i class="fas fa-code fa-2x"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-item p-4 mb-4">
+                        <div class="d-flex">
+                            <div class="service-content text-end">
+                                <a href="#" class="h5 d-block mb-2">
+                                    Backend Web Development
+                                </a>
+
+                                <p class="mb-0">
+                                    Secure backend systems using PHP, MySQL,
+                                    Laravel, APIs, authentication, and database
+                                    management.
+                                </p>
+                            </div>
+
+                            <div class="ps-4">
+                                <div class="service-btn">
+                                    <i class="fas fa-server fa-2x"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-item p-4">
+                        <div class="d-flex">
+                            <div class="service-content text-end">
+                                <a href="#" class="h5 d-block mb-2">
+                                    Mobile App Development
+                                </a>
+
+                                <p class="mb-0">
+                                    Android and iOS mobile applications with
+                                    attractive interfaces and advanced features.
+                                </p>
+                            </div>
+
+                            <div class="ps-4">
+                                <div class="service-btn">
+                                    <i class="fas fa-mobile-screen-button fa-2x"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Center Image -->
+                <div class="col-lg-4 text-center">
+                    <img src="./img/core-img/custom-web-development-1024x1018.png" alt="Services"
+                        class="img-fluid center-image">
+                </div>
+
+                <!-- Right Side -->
+                <div class="col-lg-4">
+
+                    <div class="service-item p-4 mb-4">
+                        <div class="d-flex">
+                            <div class="pe-4">
+                                <div class="service-btn">
+                                    <i class="fas fa-tools fa-2x"></i>
+                                </div>
+                            </div>
+
+                            <div class="service-content">
+                                <a href="#" class="h5 d-block mb-2">
+                                    Website Maintenance
+                                </a>
+
+                                <p class="mb-0">
+                                    Website updates, security monitoring,
+                                    backup management, bug fixes and optimization.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-item p-4 mb-4">
+                        <div class="d-flex">
+                            <div class="pe-4">
+                                <div class="service-btn">
+                                    <i class="fas fa-laptop-code fa-2x"></i>
+                                </div>
+                            </div>
+
+                            <div class="service-content">
+                                <a href="#" class="h5 d-block mb-2">
+                                    Web Projects
+                                </a>
+
+                                <p class="mb-0">
+                                    Hospital Management Systems, School Systems,
+                                    E-Commerce Websites and Custom Web Applications.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-item p-4">
+                        <div class="d-flex">
+                            <div class="pe-4">
+                                <div class="service-btn">
+                                    <i class="fas fa-palette fa-2x"></i>
+                                </div>
+                            </div>
+
+                            <div class="service-content">
+                                <a href="#" class="h5 d-block mb-2">
+                                    Graphic Design Services
+                                </a>
+
+                                <p class="mb-0">
+                                    Banner Design, Poster Design, Logo Design,
+                                    Business Cards and Social Media Graphics.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Additional Services -->
+            <div class="row mt-5">
+
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="service-item p-4 text-center">
+                        <i class="fas fa-image fa-3x text-primary mb-3"></i>
+                        <h4>Banner Design</h4>
+                        <p>
+                            Professional banner designs for websites,
+                            advertisements and social media campaigns.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="service-item p-4 text-center">
+                        <i class="fas fa-file-image fa-3x text-primary mb-3"></i>
+                        <h4>Poster Design</h4>
+                        <p>
+                            Creative posters for events, promotions,
+                            business marketing and branding.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="service-item p-4 text-center">
+                        <i class="fas fa-pen-nib fa-3x text-primary mb-3"></i>
+                        <h4>Logo Design</h4>
+                        <p>
+                            Unique logo designs that establish
+                            a strong brand identity.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="service-item p-4 text-center">
+                        <i class="fas fa-id-card fa-3x text-primary mb-3"></i>
+                        <h4>Business Card Design</h4>
+                        <p>
+                            Professional business card designs
+                            for companies and entrepreneurs.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <!-- Service End -->
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <div class="main-content-wrapper section-padding-100">
+        <div class="container">
+            <div class="row justify-content-center">
+                <!-- ============= Post Content Area Start ============= -->
+                <div class="col-12 col-lg-8">
+                    <div class="post-content-area mb-50">
+                        <!-- Catagory Area -->
+                        <div class="world-catagory-area">
+                            <ul class="nav nav-tabs" id="myTab" role="tablist">
+                                <li class="title">Update</li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link active" id="tab1" data-toggle="tab" href="#world-tab-1"
+                                        role="tab" aria-controls="world-tab-1" aria-selected="true">All</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link" id="tab2" data-toggle="tab" href="#world-tab-2" role="tab"
+                                        aria-controls="world-tab-2" aria-selected="false">Web Development</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link" id="tab3" data-toggle="tab" href="#world-tab-3" role="tab"
+                                        aria-controls="world-tab-3" aria-selected="false">Graphic Design</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link" id="tab4" data-toggle="tab" href="#world-tab-4" role="tab"
+                                        aria-controls="world-tab-4" aria-selected="false">Video &amp; Edit</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link" id="tab5" data-toggle="tab" href="#world-tab-5" role="tab"
+                                        aria-controls="world-tab-5" aria-selected="false">Ms Office</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link" id="tab6" data-toggle="tab" href="#world-tab-6" role="tab"
+                                        aria-controls="world-tab-6" aria-selected="false">Other</a>
+                                </li>
+                            </ul>
+
+                            <div class="tab-content" id="myTabContent">
+
+                                <div class="tab-pane fade show active" id="world-tab-1" role="tabpanel"
+                                    aria-labelledby="tab1">
+                                    <div class="row">
+                                        <div class="col-12 col-md-6">
+                                            <div class="world-catagory-slider owl-carousel wow fadeInUpBig"
+                                                data-wow-delay="0.1s">
+
+                                                <!-- Single Blog Post -->
+                                                <div class="single-blog-post">
+                                                    <!-- Post Thumbnail -->
+                                                    <div class="post-thumbnail">
+                                                        <img src="img/blog-img/ChatGPT Image May 23, 2026, 01_37_31 PM.png"
+                                                            alt="">
+                                                        <!-- Catagory -->
+                                                        <div class="post-cta"><a href="#">HMS System</a></div>
+                                                    </div>
+                                                    <!-- Post Content -->
+                                                    <div class="post-content">
+
+                                                        <p>A Hospital Management System (HMS) is a software application
+                                                            that helps hospitals manage patient records, appointments,
+                                                            doctor schedules, billing, pharmacy, and laboratory
+                                                            services. It automates daily hospital operations, reduces
+                                                            paperwork, improves efficiency, and provides quick access to
+                                                            medical information, helping healthcare staff deliver better
+                                                            patient care.</p>
+                                                        <!-- Post Meta -->
+                                                        <div class="post-meta">
+                                                            <p><a href="#" class="post-author">Develop</a>By <a href="#"
+                                                                    class="post-date">Dilhan Saliya</a></p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Single Blog Post -->
+                                                <div class="single-blog-post">
+                                                    <!-- Post Thumbnail -->
+                                                    <div class="post-thumbnail">
+                                                        <img src="img/blog-img/ChatGPT Image May 23, 2026, 06_53_16 PM.png"
+                                                            alt="">
+                                                        <!-- Catagory -->
+                                                        <div class="post-cta"><a href="#">Pos System</a></div>
+                                                    </div>
+                                                    <!-- Post Content -->
+                                                    <div class="post-content">
+                                                        <a href="#" class="headline">
+
+                                                        </a>
+                                                        <p>A Point of Sale (POS) System is a software and hardware
+                                                            solution used to process sales transactions, manage
+                                                            inventory, and generate bills. It helps businesses improve
+                                                            accuracy, speed up checkout processes, and track sales
+                                                            efficiently.</p>
+                                                        <!-- Post Meta -->
+                                                        <div class="post-meta">
+                                                            <p><a href="#" class="post-author">Develop</a>By<a href="#"
+                                                                    class="post-date">Dilhan Saliya</a></p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Single Blog Post -->
+                                                <div class="single-blog-post">
+                                                    <!-- Post Thumbnail -->
+                                                    <div class="post-thumbnail">
+                                                        <img src="img/blog-img/new2.png" alt="">
+                                                        <!-- Catagory -->
+                                                        <div class="post-cta"><a href="#">Travel Managment System</a>
+                                                        </div>
+                                                    </div>
+                                                    <!-- Post Content -->
+                                                    <div class="post-content">
+                                                        <p>A Travel Management System is a software application that
+                                                            helps users plan, book, and manage travel services such as
+                                                            flights, hotels, transportation, and tour packages. It
+                                                            simplifies travel arrangements, saves time, and improves the
+                                                            overall travel experience through efficient booking and
+                                                            management.</p>
+                                                        <!-- Post Meta -->
+                                                        <div class="post-meta">
+                                                            <p><a href="#" class="post-author">Develop</a> By <a
+                                                                    href="#" class="post-date">Dilhan Saliya</a></p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-12 col-md-6">
+                                            <!-- Single Blog Post -->
+                                            <div class="single-blog-post post-style-2 d-flex align-items-center wow fadeInUpBig"
+                                                data-wow-delay="0.2s">
+                                                <!-- Post Thumbnail -->
+                                                <div class="post-thumbnail">
+                                                    <img src="img/blog-img/development-tool-768x403.jpg" alt="">
+                                                </div>
+                                                <!-- Post Content -->
+                                                <div class="post-content">
+                                                    <a href="#" class="headline">
+                                                        <h5>Web Development<h5>
+                                                    </a>
+                                                    <!-- Post Meta -->
+                                                    <div class="post-meta">
+                                                        <p><a href="#" class="post-author">Design</a> By <a href="#"
+                                                                class="post-date">Dilhan Saliya</a></p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Single Blog Post -->
+                                            <div class="single-blog-post post-style-2 d-flex align-items-center wow fadeInUpBig"
+                                                data-wow-delay="0.3s">
+                                                <!-- Post Thumbnail -->
+                                                <div class="post-thumbnail">
+                                                    <img src="img/blog-img/Graphic-design-student-working-on-laptop-1-1024x684.jpg"
+                                                        alt="">
+                                                </div>
+                                                <!-- Post Content -->
+                                                <div class="post-content">
+                                                    <a href="#" class="headline">
+                                                        <h5>Graphic Design</h5>
+                                                    </a>
+                                                    <!-- Post Meta -->
+                                                    <div class="post-meta">
+                                                        <p><a href="#" class="post-author">Design </a> By <a href="#"
+                                                                class="post-date">Dilhan Saliya</a></p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Single Blog Post -->
+                                            <div class="single-blog-post post-style-2 d-flex align-items-center wow fadeInUpBig"
+                                                data-wow-delay="0.4s">
+                                                <!-- Post Thumbnail -->
+                                                <div class="post-thumbnail">
+                                                    <img src="img/blog-img/ChatGPT Image May 23, 2026, 07_24_39 PM.png"
+                                                        alt="">
+                                                </div>
+                                                <!-- Post Content -->
+                                                <div class="post-content">
+                                                    <a href="#" class="headline">
+                                                        <h5>Video Edit</h5>
+                                                    </a>
+                                                    <!-- Post Meta -->
+                                                    <div class="post-meta">
+                                                        <p><a href="#" class="post-author">Design</a> By <a href="#"
+                                                                class="post-date">Dilhan Saliya</a></p>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Single Blog Post -->
+                                            <div class="single-blog-post post-style-2 d-flex align-items-center wow fadeInUpBig"
+                                                data-wow-delay="0.5s">
+                                                <!-- Post Thumbnail -->
+                                                <div class="post-thumbnail">
+                                                    <img src="img/blog-img/ChatGPT Image May 23, 2026, 07_26_56 PM.png"
+                                                        alt="">
+                                                </div>
+                                                <!-- Post Content -->
+                                                <div class="post-content">
+                                                    <a href="#" class="headline">
+                                                        <h5>Ms Office</h5>
+                                                    </a>
+                                                    <!-- Post Meta -->
+                                                    <div class="post-meta">
+                                                        <p><a href="#" class="post-author">Design</a> By<a href="#"
+                                                                class="post-date">Dilhan Saliya</a></p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ========== Sidebar Area ========== -->
+                <div class="col-12 col-md-8 col-lg-4">
+
+                    <!-- Widget Area -->
+                    <div class="sidebar-widget-area">
+                        <h5 class="title">My Project</h5>
+                        <div class="widget-content">
+                            <!-- Single Blog Post -->
+                            <div class="single-blog-post post-style-2 d-flex align-items-center widget-post">
+                                <!-- Post Thumbnail -->
+                                <div class="post-thumbnail">
+                                    <img src="img/blog-img/ChatGPT Image May 23, 2026, 06_53_16 PM.png" alt="">
+                                </div>
+                                <!-- Post Content -->
+                                <div class="post-content">
+                                    <a href="#" class="headline">
+                                        <h5 class="mb-0">Pos System</h5>
+                                    </a>
+                                </div>
+                            </div>
+                            <!-- Single Blog Post -->
+                            <div class="single-blog-post post-style-2 d-flex align-items-center widget-post">
+                                <!-- Post Thumbnail -->
+                                <div class="post-thumbnail">
+                                    <img src="img/blog-img/ChatGPT Image May 23, 2026, 06_49_39 PM.png" alt="">
+                                </div>
+                                <!-- Post Content -->
+                                <div class="post-content">
+                                    <a href="#" class="headline">
+                                        <h5 class="mb-0">E-Commace Site</h5>
+                                    </a>
+                                </div>
+                            </div>
+                            <!-- Single Blog Post -->
+                            <div class="single-blog-post post-style-2 d-flex align-items-center widget-post">
+                                <!-- Post Thumbnail -->
+                                <div class="post-thumbnail">
+                                    <img src="img/blog-img/new2.png" alt="">
+                                </div>
+                                <!-- Post Content -->
+                                <div class="post-content">
+                                    <a href="#" class="headline">
+                                        <h5 class="mb-0">Travel Managment System</h5>
+                                    </a>
+                                </div>
+                            </div>
+                            <!-- Single Blog Post -->
+                            <div class="single-blog-post post-style-2 d-flex align-items-center widget-post">
+                                <!-- Post Thumbnail -->
+                                <div class="post-thumbnail">
+                                    <img src="img/blog-img/new1.png" alt="">
+                                </div>
+                                <!-- Post Content -->
+                                <div class="post-content">
+                                    <a href="#" class="headline">
+                                        <h5 class="mb-0">School Managment System</h5>
+                                    </a>
+                                </div>
+                            </div>
+                            <!-- Single Blog Post -->
+                            <div class="single-blog-post post-style-2 d-flex align-items-center widget-post">
+                                <!-- Post Thumbnail -->
+                                <div class="post-thumbnail">
+                                    <img src="img/blog-img/new.png" alt="">
+                                </div>
+                                <!-- Post Content -->
+                                <div class="post-content">
+                                    <a href="#" class="headline">
+                                        <h5 class="mb-0">Hospital Managment System Project</h5>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Widget Area -->
+                    <div class="sidebar-widget-area">
+                        <h5 class="title">Stay Connected</h5>
+                        <div class="widget-content">
+                            <div class="social-area d-flex justify-content-between">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                                <a href="#"><i class="fa fa-pinterest"></i></a>
+                                <a href="#"><i class="fa fa-vimeo"></i></a>
+                                <a href="#"><i class="fa fa-instagram"></i></a>
+                                <a href="#"><i class="fa fa-google"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Widget Area -->
+                </div>
+            </div>
+
+            <section class="py-5">
+                <div class="container">
+
+                    <div class="section-title">
+                        <span>Blog</span>
+                        <h2 class="fw-bold">Recent Blog</h2>
+                        <p>Latest articles about Web Development, Graphic Design and Video Editing.</p>
+                    </div>
+
+                    <div class="row g-4">
+
+                        <!-- Web Development -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="blog-card">
+
+                                <div class="blog-img"
+                                    style="background-image:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800');">
+                                </div>
+
+                                <div class="blog-content">
+
+
+
+                                    <div class="blog-meta">
+                                        <span><i class="bi bi-calendar-event"></i> Aug 10, 2025</span>
+                                        <span><i class="bi bi-person"></i> Admin</span>
+                                    </div>
+
+                                    <h3 class="blog-title">Web Development</h3>
+
+                                    <p>
+                                        Learn HTML, CSS, Bootstrap, JavaScript, PHP and MySQL
+                                        to build responsive websites and modern web applications.
+                                    </p>
+
+                                    <a href="#" class="btn btn-primary read-btn">
+                                        Read More
+                                    </a>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Graphic Design -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="blog-card">
+
+                                <div class="blog-img"
+                                    style="background-image:url('https://images.unsplash.com/photo-1626785774573-4b799315345d?w=800');">
+                                </div>
+
+                                <div class="blog-content">
+
+
+
+                                    <div class="blog-meta">
+                                        <span><i class="bi bi-calendar-event"></i> Aug 12, 2025</span>
+                                        <span><i class="bi bi-person"></i> Admin</span>
+                                    </div>
+
+                                    <h3 class="blog-title">Graphic Design</h3>
+
+                                    <p>
+                                        Create professional logos, banners, posters,
+                                        social media graphics and branding materials
+                                        using modern design tools.
+                                    </p>
+
+                                    <a href="#" class="btn btn-primary read-btn">
+                                        Read More
+                                    </a>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Video Editing -->
+                        <div class="col-lg-4 col-md-6">
+                            <div class="blog-card">
+
+                                <div class="blog-img"
+                                    style="background-image:url('https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=800');">
+                                </div>
+
+                                <div class="blog-content">
+
+
+                                    <div class="blog-meta">
+                                        <span><i class="bi bi-calendar-event"></i> Aug 15, 2025</span>
+                                        <span><i class="bi bi-person"></i> Admin</span>
+                                    </div>
+
+                                    <h3 class="blog-title">Video Editing</h3>
+
+                                    <p>
+                                        Learn professional video editing techniques,
+                                        transitions, effects, color grading and content
+                                        creation for social media platforms.
+                                    </p>
+
+                                    <a href="#" class="btn btn-primary read-btn">
+                                        Read More
+                                    </a>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Bootstrap JS -->
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+            <section id="contact" class="contact">
+                <div class="contact-box">
+                    <h3 class="text-center mb-4">
+                        <i class="bi bi-envelope-fill"></i> Contact Us
+                    </h3>
+
+                    <form id="contactForm">
+
+                        <!-- Name -->
+                        <div class="mb-3">
+                            <label class="form-label">Name</label>
+                            <div class="input-group">
+                                <span class="input-group-text"><i class="bi bi-person"></i></span>
+                                <input type="text" class="form-control" id="name" placeholder="Enter your name">
+                            </div>
+                            <div class="error" id="nameError"></div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <div class="input-group">
+                                <span class="input-group-text"><i class="bi bi-envelope"></i></span>
+                                <input type="email" class="form-control" id="email" placeholder="Enter your email">
+                            </div>
+                            <div class="error" id="emailError"></div>
+                        </div>
+
+                        <!-- Subject -->
+                        <div class="mb-3">
+                            <label class="form-label">Subject</label>
+                            <div class="input-group">
+                                <span class="input-group-text"><i class="bi bi-chat-left-text"></i></span>
+                                <input type="text" class="form-control" id="subject" placeholder="Enter subject">
+                            </div>
+                            <div class="error" id="subjectError"></div>
+                        </div>
+
+                        <!-- Message -->
+                        <div class="mb-3">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="4"
+                                placeholder="Write your message"></textarea>
+                            <div class="error" id="messageError"></div>
+                        </div>
+
+                        <!-- Button -->
+                        <button type="submit" class="btn btn-primary w-100">
+                            <i class="bi bi-send"></i> Send Message
+                        </button>
+
+                        <p id="status" class="text-center mt-3"></p>
+                    </form>
+                </div>
+
+                <!-- Bootstrap JS -->
+                <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+                <!-- EmailJS CDN -->
+                <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+                <script>
+                    // INIT EMAILJS
+                    (function () {
+                        emailjs.init("S8LQFVjH4eT-Y4xZZ"); // 🔴 replace this
+                    })();
+
+                    // FORM VALIDATION + SEND
+                    document.getElementById("contactForm").addEventListener("submit", function (e) {
+                        e.preventDefault();
+
+                        let isValid = true;
+
+                        let name = document.getElementById("name").value.trim();
+                        let email = document.getElementById("email").value.trim();
+                        let subject = document.getElementById("subject").value.trim();
+                        let message = document.getElementById("message").value.trim();
+
+                        // reset errors
+                        document.querySelectorAll(".error").forEach(el => el.innerHTML = "");
+                        document.getElementById("status").innerHTML = "";
+
+                        // Name validation
+                        if (name === "") {
+                            document.getElementById("nameError").innerHTML = "Name is required";
+                            isValid = false;
+                        }
+
+                        // Email validation
+                        let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                        if (email === "") {
+                            document.getElementById("emailError").innerHTML = "Email is required";
+                            isValid = false;
+                        } else if (!emailPattern.test(email)) {
+                            document.getElementById("emailError").innerHTML = "Invalid email format";
+                            isValid = false;
+                        }
+
+                        // Subject validation
+                        if (subject === "") {
+                            document.getElementById("subjectError").innerHTML = "Subject is required";
+                            isValid = false;
+                        }
+
+                        // Message validation
+                        if (message === "") {
+                            document.getElementById("messageError").innerHTML = "Message is required";
+                            isValid = false;
+                        }
+
+                        // If valid → send email
+                        if (isValid) {
+                            let params = {
+                                name: name,
+                                email: email,
+                                subject: subject,
+                                message: message
+                            };
+
+                            emailjs.send("service_beh9krj", "template_5rwrcjf", params)
+                                .then(function (response) {
+                                    document.getElementById("status").innerHTML =
+                                        "<span class='success'>Message sent successfully!</span>";
+
+                                    document.getElementById("contactForm").reset();
+                                }, function (error) {
+                                    document.getElementById("status").innerHTML =
+                                        "<span style='color:red;'>Failed to send message</span>";
+                                });
+                        }
+                    });
+                </script>
+
+            </section>
+
+<section id="footer" class="footer">
+    <footer id="footer" class="footer-16 footer position-relative">
+    
+        <div class="container">
+    
+            <div class="footer-main" data-aos="fade-up" data-aos-delay="100">
+                <div class="row align-items-start">
+    
+                    <div class="col-lg-5">
+                        <div class="brand-section">
+                            <a href="index.html" class="logo d-flex align-items-center mb-4">
+                                <span class="sitename">Ds Web Service</span>
+                            </a>
+                            <p class="brand-description">A web service is a technology that allows different applications or systems to communicate with each other over the
+                            internet. It uses standard web protocols such as HTTP to send and receive data between a client and a server.</p>
+    
+                            <div class="contact-info mt-5">
+                                <div class="contact-item">
+                                    <i class="bi bi-geo-alt"></i>
+                                    <span>5/1/A Mahiyangana Road Udadumbara</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="bi bi-telephone"></i>
+                                    <span>0763029980</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="bi bi-envelope"></i>
+                                    <span>dilhans114@gmail.com</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <div class="col-lg-7">
+                        <div class="footer-nav-wrapper">
+                            <div class="row">
+    
+                                <div class="col-6 col-lg-3">
+                                    <div class="nav-column">
+                                        <h6>Useful Links</h6>
+                                        <nav class="footer-nav">
+                                            <a href="#!">Home</a>
+                                            <a href="#!">About</a>
+                                            <a href="#!">Service</a>
+                                            <a href="#!">Update</a>
+                                            <a href="#!">Contact</a>
+                                        </nav>
+                                    </div>
+                                </div>
+    
+                                <div class="col-6 col-lg-3">
+                                    <div class="nav-column">
+                                        <h6>Our Services</h6>
+                                        <nav class="footer-nav">
+                                            <a href="#!">Web Design</a>
+                                            <a href="#!">Web Development</a>
+                                            <a href="#!">Mobile Apps</a>
+                                            <a href="#!">Graphic Design</a>
+                                            <a href="#!">Video Edit</a>
+                                        </nav>
+                                    </div>
+                                </div>
+    
+                                <div class="col-6 col-lg-3">
+                                    <div class="nav-column">
+                                        <h6>Resources</h6>
+                                        <nav class="footer-nav">
+                                            <a href="#!">Design Blog</a>
+                                            <a href="#!">Style Guide</a>
+                                            <a href="#!">Free Assets</a>
+                                            <a href="#!">Tutorials</a>
+                                            <a href="#!">Inspiration</a>
+                                        </nav>
+                                    </div>
+                                </div>
+    
+                                <div class="col-6 col-lg-3">
+                                    <div class="nav-column">
+                                        <h6>Connect</h6>
+                                        <nav class="footer-nav">
+                                            <a href="#!">Start Project</a>
+                                            <a href="#!">Schedule Call</a>
+                                            <a href="#!">Join Newsletter</a>
+                                            <a href="#!">Follow Updates</a>
+                                            <a href="#!">Partnership</a>
+                                        </nav>
+                                    </div>
+                                </div>
+    
+                            </div>
+                        </div>
+                    </div>
+    
+                </div>
+            </div>
+    
+        </div>
+    
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="bottom-content" data-aos="fade-up" data-aos-delay="300">
+                    <div class="row align-items-center">
+    
+                        <div class="col-lg-6">
+                            <div class="copyright">
+                                <p>© <span class="sitename">Ds Web Service</span>. All rights reserved.</p>
+                            </div>
+                        </div>
+    
+                        <div class="col-lg-6">
+                            <div class="legal-links">
+                                <a href="#!">Privacy Policy</a>
+                                <a href="#!">Terms of Service</a>
+                                <a href="#!">Cookie Policy</a>
+                                <div class="credits">
+                                    <!-- All the links in the footer should remain intact. -->
+                                    <!-- You can delete the links only if you've purchased the pro version. -->
+                                    <!-- Licensing information: https://bootstrapmade.com/license/ -->
+                                    <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+                                    Designed by <a href="https://bootstrapmade.com/">Ds</a>. Web Service <a
+                                        href="https://themewagon.com" target="_blank">Udadumbara</a>
+                                </div>
+                            </div>
+                        </div>
+    
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+    </footer>
+</section>
+
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+            <!-- jQuery (Necessary for All JavaScript Plugins) -->
+            <script src="js/jquery/jquery-2.2.4.min.js"></script>
+            <!-- Popper js -->
+            <script src="js/popper.min.js"></script>
+            <!-- Bootstrap js -->
+            <script src="js/bootstrap.min.js"></script>
+            <!-- Plugins js -->
+            <script src="js/plugins.js"></script>
+            <!-- Active js -->
+            <script src="js/active.js"></script>
+
+</body>
+
+</html>
